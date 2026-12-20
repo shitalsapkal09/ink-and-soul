@@ -4,6 +4,7 @@ import "./App.css";
 import {
   Routes,
   Route,
+  Navigate,
   useLocation,
 } from "react-router-dom";
 
@@ -118,6 +119,12 @@ function App() {
         <Route
           path="/contact"
           element={<Contact />}
+        />
+
+        {/* UNKNOWN URL */}
+        <Route
+          path="*"
+          element={<Navigate to="/" replace />}
         />
 
       </Routes>
